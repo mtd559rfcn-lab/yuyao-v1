@@ -1,0 +1,13 @@
+# 浏览器自动化
+playwright>=1.40.0
+
+# 用例文件解析
+openpyxl>=3.1.0
+xmindparser>=1.2.0
+markdown>=3.5.0
+
+# 环境配置
+python-dotenv>=1.0.0
+
+# LLM 接入（兼容 OpenAI API 格式的模型均可用）
+openai>=1.10.0
